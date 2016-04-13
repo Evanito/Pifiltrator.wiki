@@ -8,7 +8,7 @@ The autocrack.sh file is created automatically the first time you run pifiltrate
 ###Examples:
 ---
 ####nmap host scan
-autocrack.sh - requires nmap to be installed
+Requires nmap to be installed
 ```
 nmap -oX nmapscan.xml -sn 192.168.1.0/24
 ```
@@ -16,7 +16,7 @@ Checks local network for any hosts, then saves results to nmapscan.xml
 
 ---
 ####Sn1per moderate scan
-autocrack.sh - requires [Sn1per to be installed](https://github.com/1N3/Sn1per)
+Requires [Sn1per to be installed](https://github.com/1N3/Sn1per)
 ```
 echo 192.168.1.0/24 > targets.txt
 ./sniper targets.txt airstrike report
