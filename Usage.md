@@ -1,4 +1,3 @@
-#Usage
 Argument | Short | Input (Example) | Explanation
 :---- | :---: | :---: | :---
 --background | -bg | N/A | Will run the program with stdout to a logfile instead of into terminal.
