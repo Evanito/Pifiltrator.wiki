@@ -1,7 +1,7 @@
 Argument | Short | Input (Example) | Explanation
 :---- | :---: | :---: | :---
 --background | -bg | N/A | Will run the program with stdout to a logfile instead of into terminal.
---autocrack | -ac | N/A | Will execute autocrack.sh once infiltration is successful. Fill it with custom commands, such as [these.](https://github.com/Evanito/Pifiltrator/wiki/autocrack.sh)
+--autocrack | -ac | N/A | Will execute autocrack.sh once infiltration is successful. Fill it with custom commands, such as [these.](https://github.com/Evanito/Pifiltrator/wiki/autocrack.sh#examples)
 --interface | -i | Interface (wlan0) | Choose which interface to use and override auto-selection.
 --testmode | -test | N/A | Will skip check for internet and will always attempt to crack nearby APs.
 --address | -addr | Email (recepient@gmail.com) | Email address to receive success notification email.
