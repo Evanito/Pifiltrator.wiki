@@ -10,5 +10,4 @@ Argument | Short | Input (Example) | Explanation
 --wpaattack | -wpa | N/A | Enables slower WPA sniffing and cracking technique as last resort. (Requires dictionary)
 --dictionary | -dict | Dictionary (/root/rockyou.txt) | Dictionary file to use with wpa attack.
 --update | N/A | N/A | Updates program from stable branch of Github once infiltration is successful. Will then restart and resume other operations including autocrack.
---noreboot | N/A | N/A | Program won't restart computer to cycle a bad run. Not recommended in practice, but useful when testing.
 ***
