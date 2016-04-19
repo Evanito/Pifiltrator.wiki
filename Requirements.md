@@ -9,3 +9,4 @@ Cannot install using script:
 * python 2.7
 * python-scapy
 * A wireless card capable of injection
+* Linux
