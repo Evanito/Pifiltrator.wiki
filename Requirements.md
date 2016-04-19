@@ -11,3 +11,7 @@ Cannot install using script:
 * python-netifaces
 * A wireless card capable of injection
 * Linux
+
+Recommended:
+* [Wifi Python Library](https://github.com/rockymeza/wifi)
+* cowpatty
