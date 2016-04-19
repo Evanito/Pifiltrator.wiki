@@ -8,5 +8,6 @@ Can install using script:
 Cannot install using script:
 * python 2.7
 * python-scapy
+* python-netifaces
 * A wireless card capable of injection
 * Linux
