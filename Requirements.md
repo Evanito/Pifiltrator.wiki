@@ -10,7 +10,7 @@ Cannot install using script:
 * python-scapy
 * python-netifaces
 * A wireless card capable of injection
-* Linux
+* Linux (Kali Linux highly recommended)
 
 Recommended:
 * [Wifi Python Library](https://github.com/rockymeza/wifi)
